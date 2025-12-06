@@ -1,0 +1,7 @@
+{
+  "name": "SmartMove AI Estimator",
+  "description": "AI-powered moving and junk removal estimation tool. Upload room photos to get an instant quote simulation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
